@@ -36,11 +36,11 @@ const jobs: Job[] = [
   {
     company: "Unitify",
     meta: <><span>SaaS для управления недвижимостью · </span><a href="https://unitify.com/" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-foreground">unitify.com</a></>,
-    period: "нояб. 2025 — н.в.",
+    period: "нояб. 2025 — дек. 2026",
     role: "Marketing Lead",
     body: (
       <div>
-        <p>Отвечаю за международную B2B-коммуникацию и digital-продвижение PropTech-продукта:</p>
+        <p>Отвечала за международную B2B-коммуникацию и digital-продвижение: вела LinkedIn-аутрич, готовила питчи и сопровождала лиды от первого контакта до встречи. Запускала рекламные кампании в Google Ads, Яндекс Директе и LinkedIn, вела корпоративные соцсети и блог, готовила презентации и материалы для партнёров и медиа (RU/EN). Организовывала участие компании в отраслевых мероприятиях (MIPIM, MOVE Summit, Realty Forum Batumi).</p>
         <ul className="mt-4 space-y-2 text-muted-foreground">
           <li>— LinkedIn-аутрич: сегментация и рост целевой B2B-базы (2K+ контактов), развитие воронки коммуникации, подготовка питчей, автоматизация сообщений и сопровождение лидов от первого контакта до встречи.</li>
           <li>— Запуск и ведение рекламных кампаний в Яндекс.Директ, Google Ads и LinkedIn. За 2 месяца при бюджете ≈ $2,3K — 18K+ кликов и 380+ конверсий; CR в Яндекс.Директ — 2,12%, CTR в Google Ads — до 7,5%, ER в LinkedIn — до 1,4%.</li>

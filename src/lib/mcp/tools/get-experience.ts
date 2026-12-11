@@ -4,10 +4,10 @@ const EXPERIENCE = [
   {
     company: "Unitify",
     meta: "SaaS для управления недвижимостью — unitify.com",
-    period: "нояб. 2025 — н.в.",
+    period: "нояб. 2025 — дек. 2026",
     role: "Marketing Executive",
     summary:
-      "Международная B2B-коммуникация и digital-продвижение PropTech-продукта: LinkedIn-аутрич (2K+ контактов), Яндекс.Директ / Google Ads / LinkedIn Ads, блог и соцсети, участие в MOVE Summit 2026 и MIPIM 2026.",
+      "Отвечала за международную B2B-коммуникацию и digital-продвижение: вела LinkedIn-аутрич, готовила питчи и сопровождала лиды от первого контакта до встречи. Запускала рекламные кампании в Google Ads, Яндекс Директе и LinkedIn, вела корпоративные соцсети и блог, готовила презентации и материалы для партнёров и медиа (RU/EN). Организовывала участие компании в отраслевых мероприятиях (MIPIM, MOVE Summit, Realty Forum Batumi).",
   },
   {
     company: "Megamod",
