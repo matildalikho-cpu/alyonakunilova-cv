@@ -2,6 +2,7 @@ import * as React from "react";
 import { createFileRoute } from "@tanstack/react-router";
 
 import alenaPhoto from "@/assets/alyona-portrait.png.asset.json";
+import ktotochnoLogo from "@/assets/ktotochno-logo.png.asset.json";
 import tabletopAsset from "@/assets/hero-tabletop.png.asset.json";
 import projectKodGoroda from "@/assets/project-kod-goroda.jpg";
 import projectSolidarnost from "@/assets/project-solidarnost.jpg";
@@ -245,7 +246,10 @@ function Resume() {
           <div className="mt-6 grid gap-6">
             <div className="rounded-3xl border border-border bg-background p-8">
               <div className="mb-3 text-sm font-medium uppercase tracking-wider text-muted-foreground">Сегодня</div>
-              <p className="text-lg leading-relaxed text-foreground/85">В роли CEO и бизнес-скаута с сентября 2026 года вместе с партнёрами развиваю собственный онлайн-проект Кто точно знает, сервис доступа к живому опыту. Здесь можно выбрать практика, у которого есть нужный опыт и купить час его времени, чтобы поговорить.</p>
+              <p className="text-lg leading-relaxed text-foreground/85">В роли CEO и бизнес-скаута с сентября 2026 года вместе с партнёрами развиваю собственный онлайн-проект <a href="https://ktotochno.ru/" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-foreground">Кто точно знает</a>, сервис доступа к живому опыту. Здесь можно выбрать практика, у которого есть нужный опыт и купить час его времени, чтобы поговорить.</p>
+              <a href="https://ktotochno.ru/" target="_blank" rel="noreferrer" aria-label="Кто точно знает — сайт проекта" className="mt-5 inline-flex transition-opacity hover:opacity-80">
+                <img src={ktotochnoLogo.url} alt="Кто точно знает" className="h-9 w-auto md:h-10" loading="lazy" />
+              </a>
             </div>
           </div>
         </div>
