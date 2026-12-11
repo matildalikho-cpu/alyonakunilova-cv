@@ -103,6 +103,33 @@ const skillGroups = [
   { title: "Языки", items: ["Английский — C1", "Русский — родной"] },
 ];
 
+const heroBooks = [
+  { label: "PR и СМИ", color: "var(--book-1)", w: 86, x: 4 },
+  { label: "Ивент-менеджмент", color: "var(--book-3)", w: 92, x: -3 },
+  { label: "GTM-запуски", color: "var(--book-2)", w: 80, x: 6 },
+  { label: "Продюсирование образовательных продуктов", color: "var(--book-5)", w: 100, x: 0 },
+  { label: "Контент-стратегия", color: "var(--book-4)", w: 90, x: -5 },
+  { label: "Комьюнити-менеджмент", color: "var(--book-6)", w: 96, x: 3 },
+];
+
+function HeroBooks() {
+  return (
+    <a href="#skills" aria-label="Перейти к навыкам" className="pointer-events-auto absolute bottom-[9.1796875%] right-[calc(100%+1.5rem)] hidden w-[330px] flex-col-reverse lg:flex">
+      {heroBooks.map((b) => (
+        <span
+          key={b.label}
+          className="relative block rounded-[3px] px-3 py-[5px] whitespace-nowrap text-center text-[11px] font-semibold uppercase leading-tight tracking-wider shadow-[0_2px_3px_rgba(0,0,0,0.25)] transition-transform duration-300 hover:-translate-x-2"
+          style={{ backgroundColor: b.color, color: "var(--book-ink)", width: `${b.w}%`, marginLeft: `calc(${(100 - b.w) / 2}% + ${b.x}px)`, backgroundImage: "linear-gradient(to bottom, rgba(255,255,255,0.18), transparent 35%, rgba(0,0,0,0.18))" }}
+        >
+          <span className="absolute inset-y-0 left-2 w-px bg-[var(--book-ink)] opacity-40" />
+          <span className="absolute inset-y-0 right-2 w-px bg-[var(--book-ink)] opacity-40" />
+          {b.label}
+        </span>
+      ))}
+    </a>
+  );
+}
+
 function Spoiler({ children }: { children: React.ReactNode }) {
   const [revealed, setRevealed] = React.useState(false);
   return (
@@ -200,6 +227,7 @@ function Resume() {
               backgroundSize: "auto 100%",
             }}
           />
+          <HeroBooks />
           <img src={alenaPhoto.url} alt="Алёна Кунилова" className="absolute inset-0 h-full w-full object-contain" fetchPriority="high" />
         </div>
       </section>
