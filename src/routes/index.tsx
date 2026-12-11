@@ -128,6 +128,20 @@ function HeroBooks() {
   );
 }
 
+function HeroBooksMini() {
+  return (
+    <a href="#skills" aria-label="Перейти к навыкам" className="pointer-events-auto absolute bottom-[9.1796875%] right-[calc(100%-0.25rem)] flex w-[64px] flex-col-reverse md:hidden">
+      {heroBooks.map((b) => (
+        <span
+          key={b.label}
+          className="block h-[6px] rounded-[2px] shadow-[0_1px_2px_rgba(0,0,0,0.25)]"
+          style={{ backgroundColor: b.color, width: `${b.w}%`, marginLeft: `calc(${(100 - b.w) / 2}% + ${b.x / 4}px)`, backgroundImage: "linear-gradient(to bottom, rgba(255,255,255,0.18), transparent 35%, rgba(0,0,0,0.18))" }}
+        />
+      ))}
+    </a>
+  );
+}
+
 function Spoiler({ children }: { children: React.ReactNode }) {
   const [revealed, setRevealed] = React.useState(false);
   return (
@@ -237,6 +251,7 @@ function Resume() {
             }}
           />
           <HeroBooks />
+          <HeroBooksMini />
           <img src={alenaPhotoUrl} alt="Алёна Кунилова" className="absolute inset-0 h-full w-full object-contain" fetchPriority="high" />
         </div>
       </section>
