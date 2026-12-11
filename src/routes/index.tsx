@@ -38,19 +38,7 @@ const jobs: Job[] = [
     meta: <><span>SaaS для управления недвижимостью · </span><a href="https://unitify.com/" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-foreground">unitify.com</a></>,
     period: "нояб. 2025 — дек. 2026",
     role: "Marketing Lead",
-    body: (
-      <div>
-        <p>Отвечала за международную B2B-коммуникацию и digital-продвижение: вела LinkedIn-аутрич, готовила питчи и сопровождала лиды от первого контакта до встречи. Запускала рекламные кампании в Google Ads, Яндекс Директе и LinkedIn, вела корпоративные соцсети и блог, готовила презентации и материалы для партнёров и медиа (RU/EN). Организовывала участие компании в отраслевых мероприятиях (MIPIM, MOVE Summit, Realty Forum Batumi).</p>
-        <ul className="mt-4 space-y-2 text-muted-foreground">
-          <li>— LinkedIn-аутрич: сегментация и рост целевой B2B-базы (2K+ контактов), развитие воронки коммуникации, подготовка питчей, автоматизация сообщений и сопровождение лидов от первого контакта до встречи.</li>
-          <li>— Запуск и ведение рекламных кампаний в Яндекс.Директ, Google Ads и LinkedIn. За 2 месяца при бюджете ≈ $2,3K — 18K+ кликов и 380+ конверсий; CR в Яндекс.Директ — 2,12%, CTR в Google Ads — до 7,5%, ER в LinkedIn — до 1,4%.</li>
-          <li>— Ведение корпоративных соцсетей и <a href="https://unitify.com/en/blog" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-foreground">блога</a>: контент-план, публикации и развитие <a href="https://www.linkedin.com/company/unitifyandmanage/" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-foreground">LinkedIn-страницы</a> — органический рост с 10 до 170+ подписчиков за 2 месяца.</li>
-          <li>— Подготовка контента и коммуникации для B2B-партнёров и медиа (RU/EN): презентации, рекламные материалы, адаптация и переводы.</li>
-          <li>— Организация участия в отраслевых мероприятиях, включая <a href="https://unitify.com/en/blog/key-takeaways-from-move-summit-in-tashkent" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-foreground">MOVE Summit 2026</a> (Ташкент),&nbsp;<a href="https://unitify.com/en/blog/what-mipim-2026-revealed-about-ai-in-real-estate" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-foreground">MIPIM 2026</a> (Канны) и Realty Forum Batumi.</li>
-          <li>— Сопровождение переговоров фаундера: follow-up коммуникация, координация договорённостей и партнёрских процессов.</li>
-        </ul>
-      </div>
-    ),
+    body: <p className="text-muted-foreground">Отвечала за международную B2B-коммуникацию и digital-продвижение: вела LinkedIn-аутрич, готовила питчи и сопровождала лиды от первого контакта до встречи. Запускала рекламные кампании в Google Ads, Яндекс Директе и LinkedIn, вела корпоративные соцсети и блог, готовила презентации и материалы для партнёров и медиа (RU/EN). Организовывала участие компании в отраслевых мероприятиях (MIPIM, MOVE Summit, Realty Forum Batumi).</p>,
   },
   {
     company: "Megamod",
