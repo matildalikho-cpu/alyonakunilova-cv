@@ -2,6 +2,7 @@ import * as React from "react";
 import { createFileRoute } from "@tanstack/react-router";
 
 import alenaPhoto from "@/assets/alyona-portrait.png.asset.json";
+import tabletopAsset from "@/assets/hero-tabletop.png.asset.json";
 import projectKodGoroda from "@/assets/project-kod-goroda.jpg";
 import projectSolidarnost from "@/assets/project-solidarnost.jpg";
 import projectMampochitaiPoster from "@/assets/project-mampochitai-poster.jpg";
@@ -189,8 +190,17 @@ function Resume() {
           </div>
         </div>
         </div>
-        <div className="pointer-events-none relative ml-auto h-[340px] w-[min(100%,390px)] md:absolute md:inset-y-0 md:right-0 md:h-full md:w-[46%]">
-          <img src={alenaPhoto.url} alt="Алёна Кунилова" className="absolute right-0 bottom-0 h-full w-full object-contain object-right-bottom" fetchPriority="high" />
+        <div className="pointer-events-none relative ml-auto h-[340px] aspect-[950/1024] md:absolute md:right-0 md:bottom-0 md:h-full md:w-auto md:aspect-[950/1024]">
+          <div
+            aria-hidden
+            className="absolute right-full bottom-0 -z-10 h-[9.1796875%] w-[200vw] bg-repeat-x"
+            style={{
+              backgroundImage: `url(${tabletopAsset.url})`,
+              backgroundPosition: "right bottom",
+              backgroundSize: "auto 100%",
+            }}
+          />
+          <img src={alenaPhoto.url} alt="Алёна Кунилова" className="absolute inset-0 h-full w-full object-contain" fetchPriority="high" />
         </div>
       </section>
 
