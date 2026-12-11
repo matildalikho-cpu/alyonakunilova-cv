@@ -218,6 +218,17 @@ function Resume() {
         <div className="pointer-events-none relative ml-auto h-[340px] aspect-[950/1024] md:absolute md:right-0 md:bottom-0 md:h-full md:w-auto md:aspect-[950/1024]">
           <div
             aria-hidden
+            className="absolute right-full bottom-0 -z-[5] h-[9.1796875%] w-[10%] -scale-x-100 bg-no-repeat md:hidden"
+            style={{
+              maskImage: "linear-gradient(to left, transparent, black 70%)",
+              WebkitMaskImage: "linear-gradient(to left, transparent, black 70%)",
+              backgroundImage: `url(${alenaPhotoUrl})`,
+              backgroundPosition: "left bottom",
+              backgroundSize: "1000% auto",
+            }}
+          />
+          <div
+            aria-hidden
             className="absolute right-full bottom-0 -z-10 h-[9.1796875%] w-[200vw] bg-repeat-x"
             style={{
               backgroundImage: `url(${tabletopUrl})`,
