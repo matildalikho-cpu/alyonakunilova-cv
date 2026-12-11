@@ -98,7 +98,6 @@ const heroBooks = [
   { label: "GTM-запуски", color: "var(--book-2)", w: 80, x: 6 },
   { label: "Продюсирование образовательных продуктов", color: "var(--book-5)", w: 100, x: 0 },
   { label: "Контент-стратегия", color: "var(--book-4)", w: 90, x: -5 },
-  { label: "Комьюнити-менеджмент", color: "var(--book-6)", w: 96, x: 3 },
   { label: "Соцсети", color: "var(--book-7)", w: 76, x: -6 },
   { label: "ABM-контент", color: "var(--book-8)", w: 84, x: 5 },
   { label: "Сторителлинг", color: "var(--book-9)", w: 80, x: -3 },
@@ -108,6 +107,7 @@ const heroBooks = [
   { label: "Публичные выступления", color: "var(--book-13)", w: 90, x: -2 },
   { label: "Международный маркетинг", color: "var(--book-14)", w: 94, x: 3 },
   { label: "Предпринимательство", color: "var(--book-15)", w: 86, x: -5 },
+  { label: "Комьюнити-менеджмент", color: "var(--book-6)", w: 96, x: 3 },
 ];
 
 function HeroBooks() {
