@@ -99,15 +99,24 @@ const heroBooks = [
   { label: "Продюсирование образовательных продуктов", color: "var(--book-5)", w: 100, x: 0 },
   { label: "Контент-стратегия", color: "var(--book-4)", w: 90, x: -5 },
   { label: "Комьюнити-менеджмент", color: "var(--book-6)", w: 96, x: 3 },
+  { label: "Соцсети", color: "var(--book-7)", w: 76, x: -6 },
+  { label: "ABM-контент", color: "var(--book-8)", w: 84, x: 5 },
+  { label: "Сторителлинг", color: "var(--book-9)", w: 80, x: -3 },
+  { label: "Маркетинговые коммуникации", color: "var(--book-10)", w: 98, x: 2 },
+  { label: "Инфлюенс-маркетинг", color: "var(--book-11)", w: 88, x: -4 },
+  { label: "Работа с селебрити", color: "var(--book-12)", w: 84, x: 6 },
+  { label: "Публичные выступления", color: "var(--book-13)", w: 90, x: -2 },
+  { label: "Международный маркетинг", color: "var(--book-14)", w: 94, x: 3 },
+  { label: "Предпринимательство", color: "var(--book-15)", w: 86, x: -5 },
 ];
 
 function HeroBooks() {
   return (
-    <a href="#skills" aria-label="Перейти к навыкам" className="pointer-events-auto absolute bottom-[9.1796875%] right-[calc(100%+1.5rem)] hidden w-[330px] flex-col-reverse lg:flex">
+    <a href="#skills" aria-label="Перейти к навыкам" className="pointer-events-auto absolute bottom-[9.1796875%] right-[calc(100%+1rem)] hidden w-[316px] flex-col-reverse xl:flex 2xl:right-[calc(100%+1.5rem)] 2xl:w-[342px]">
       {heroBooks.map((b) => (
         <span
           key={b.label}
-          className="relative block rounded-[3px] px-3 py-[5px] whitespace-nowrap text-center text-[11px] font-semibold uppercase leading-tight tracking-wider shadow-[0_2px_3px_rgba(0,0,0,0.25)] transition-transform duration-300 hover:-translate-x-2"
+          className="relative block rounded-[3px] px-3 py-[5px] whitespace-nowrap text-center text-[10px] font-semibold uppercase leading-tight tracking-wider shadow-[0_2px_3px_rgba(0,0,0,0.25)] transition-transform duration-300 hover:-translate-x-2 2xl:text-[11px]"
           style={{ backgroundColor: b.color, color: "var(--book-ink)", width: `${b.w}%`, marginLeft: `calc(${(100 - b.w) / 2}% + ${b.x}px)`, backgroundImage: "linear-gradient(to bottom, rgba(255,255,255,0.18), transparent 35%, rgba(0,0,0,0.18))" }}
         >
           <span className="absolute inset-y-0 left-2 w-px bg-[var(--book-ink)] opacity-40" />
@@ -189,7 +198,7 @@ function Resume() {
         </div>
         <div className="relative z-10 md:w-[55%] md:pr-8">
           <div>
-            <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">Алёна Кунилова</h1>
+            <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl xl:text-5xl 2xl:text-6xl">Алёна Кунилова</h1>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
               Маркетинговые коммуникации
             </p>
