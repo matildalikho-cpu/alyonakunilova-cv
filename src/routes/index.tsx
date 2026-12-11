@@ -245,7 +245,7 @@ function Resume() {
           <div className="mt-6 grid gap-6">
             <div className="rounded-3xl border border-border bg-background p-8">
               <div className="mb-3 text-sm font-medium uppercase tracking-wider text-muted-foreground">Сегодня</div>
-              <p className="text-lg leading-relaxed text-foreground/85">Работаю в международном стартапе для управдомов и управляющих компаний. Отвечаю за маркетинговые коммуникации: контент для блога и соцсетей, презентационные материалы, лидогенерацию, ивенты, скрипты для продаж и коммерческие предложения. Активно использую AI-инструменты в работе.</p>
+              <p className="text-lg leading-relaxed text-foreground/85">В роли CEO и бизнес-скаута с сентября 2026 года вместе с партнёрами развиваю собственный онлайн-проект Кто точно знает, сервис доступа к живому опыту. Здесь можно выбрать практика, у которого есть нужный опыт и купить час его времени, чтобы поговорить.</p>
             </div>
           </div>
         </div>
