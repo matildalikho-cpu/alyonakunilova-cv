@@ -1,5 +1,6 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { Outlet, Link, createRootRouteWithContext } from "@tanstack/react-router";
+import { Outlet, Link, HeadContent, Scripts, createRootRouteWithContext } from "@tanstack/react-router";
+import stylesheet from "../styles.css?url";
 
 function NotFoundComponent() {
   return (
@@ -28,10 +29,25 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  shellComponent: RootDocument,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
   errorComponent: ErrorComponent,
 });
+
+function RootDocument({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="ru">
+      <head>
+        <meta charSet="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href={stylesheet} />
+        <HeadContent />
+      </head>
+      <body>{children}<Scripts /></body>
+    </html>
+  );
+}
 
 function RootComponent() {
   const queryClient = new QueryClient();

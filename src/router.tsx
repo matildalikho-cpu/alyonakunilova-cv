@@ -4,7 +4,7 @@ import { routeTree } from "./routeTree.gen";
 
 export const getRouter = () => {
   const queryClient = new QueryClient();
-  const basepath = window.location.hostname.endsWith("github.io")
+  const basepath = typeof window !== "undefined" && window.location.hostname.endsWith("github.io")
     ? "/alyonakunilova-cv"
     : "/";
   const router = createRouter({

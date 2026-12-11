@@ -1,7 +1,7 @@
 import * as React from "react";
 import { createFileRoute } from "@tanstack/react-router";
 
-import alenaPhoto from "@/assets/profile-orange.png";
+import alenaPhoto from "@/assets/alyona-portrait.png.asset.json";
 import projectKodGoroda from "@/assets/project-kod-goroda.jpg";
 import projectSolidarnost from "@/assets/project-solidarnost.jpg";
 import projectMampochitaiPoster from "@/assets/project-mampochitai-poster.jpg";
@@ -165,12 +165,13 @@ function Resume() {
         </div>
       </header>
 
-      <section className="mx-auto max-w-6xl px-6 pt-8 pb-12 md:pt-12 md:pb-16">
-        <div className="mb-6 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+      <section className="relative isolate overflow-hidden bg-background">
+        <div className="relative mx-auto max-w-6xl px-6 pt-8 pb-0 md:flex md:min-h-[480px] md:flex-col md:justify-center md:py-16">
+        <div className="relative z-10 mb-6 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
           <span>CV</span>
         </div>
-        <div className="flex flex-col-reverse items-start gap-6 md:flex-row md:items-center md:gap-10">
-          <div className="flex-1">
+        <div className="relative z-10 md:w-[55%] md:pr-8">
+          <div>
             <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl">Алёна Кунилова</h1>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
               Маркетинговые коммуникации
@@ -186,11 +187,10 @@ function Resume() {
             </div>
             <p className="mt-4 text-xs text-muted-foreground">{"\n"}</p>
           </div>
-          <div className="shrink-0">
-            <div className="relative flex h-40 w-40 items-center justify-center overflow-hidden rounded-3xl bg-[var(--accent-orange)] md:h-56 md:w-56">
-              <img src={alenaPhoto} alt="Алёна Кунилова" className="h-full w-full object-cover" />
-            </div>
-          </div>
+        </div>
+        </div>
+        <div className="pointer-events-none relative ml-auto h-[340px] w-[min(100%,390px)] md:absolute md:inset-y-0 md:right-0 md:h-full md:w-[46%]">
+          <img src={alenaPhoto.url} alt="Алёна Кунилова" className="absolute right-0 bottom-0 h-full w-full object-contain object-right-bottom" fetchPriority="high" />
         </div>
       </section>
 
