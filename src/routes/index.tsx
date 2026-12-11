@@ -178,7 +178,7 @@ function Resume() {
     <div className="min-h-screen bg-background text-foreground">
       <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-4">
-          <div className="text-lg font-semibold tracking-tight">Алёна Кунилова</div>
+          <div aria-hidden />
           <nav className="hidden items-center gap-x-5 gap-y-2 text-sm text-muted-foreground md:flex md:flex-wrap md:justify-end">
             <a href="#about" className="transition-colors hover:text-foreground">О себе</a>
             <a href="#experience" className="transition-colors hover:text-foreground">Опыт работы</a>
