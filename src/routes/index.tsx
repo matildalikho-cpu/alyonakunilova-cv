@@ -1,9 +1,9 @@
 import * as React from "react";
 import { createFileRoute } from "@tanstack/react-router";
 
-const alenaPhotoUrl = "https://id-preview--f1f7fc3d-a9c1-4a45-89bc-1e9dec770e05.lovable.app/__l5e/assets-v1/92a3963e-e982-48e7-bc41-d3fb18a84c84/alyona-portrait.png?v=1";
-const ktotochnoLogoUrl = "https://id-preview--f1f7fc3d-a9c1-4a45-89bc-1e9dec770e05.lovable.app/__l5e/assets-v1/cd4410fd-40f0-49c2-bbe4-514de42fb02c/ktotochno-logo.png";
-const tabletopUrl = "https://id-preview--f1f7fc3d-a9c1-4a45-89bc-1e9dec770e05.lovable.app/__l5e/assets-v1/874c4133-f314-4cc8-bf47-5df4ce9ce6f5/hero-tabletop.png";
+const alenaPhotoUrl = "/alyona-portrait.webp";
+const ktotochnoLogoUrl = "/ktotochno-logo.webp";
+const tabletopUrl = "/hero-tabletop.webp";
 import projectKodGoroda from "@/assets/project-kod-goroda.jpg";
 import projectSolidarnost from "@/assets/project-solidarnost.jpg";
 import projectMampochitaiPoster from "@/assets/project-mampochitai-poster.jpg";
