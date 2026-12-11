@@ -1,9 +1,9 @@
 import * as React from "react";
 import { createFileRoute } from "@tanstack/react-router";
 
-import alenaPhoto from "@/assets/alyona-portrait.png.asset.json";
-import ktotochnoLogo from "@/assets/ktotochno-logo.png.asset.json";
-import tabletopAsset from "@/assets/hero-tabletop.png.asset.json";
+const alenaPhotoUrl = "https://id-preview--f1f7fc3d-a9c1-4a45-89bc-1e9dec770e05.lovable.app/__l5e/assets-v1/92a3963e-e982-48e7-bc41-d3fb18a84c84/alyona-portrait.png?v=1";
+const ktotochnoLogoUrl = "https://id-preview--f1f7fc3d-a9c1-4a45-89bc-1e9dec770e05.lovable.app/__l5e/assets-v1/cd4410fd-40f0-49c2-bbe4-514de42fb02c/ktotochno-logo.png";
+const tabletopUrl = "https://id-preview--f1f7fc3d-a9c1-4a45-89bc-1e9dec770e05.lovable.app/__l5e/assets-v1/874c4133-f314-4cc8-bf47-5df4ce9ce6f5/hero-tabletop.png";
 import projectKodGoroda from "@/assets/project-kod-goroda.jpg";
 import projectSolidarnost from "@/assets/project-solidarnost.jpg";
 import projectMampochitaiPoster from "@/assets/project-mampochitai-poster.jpg";
@@ -220,13 +220,13 @@ function Resume() {
             aria-hidden
             className="absolute right-full bottom-0 -z-10 h-[9.1796875%] w-[200vw] bg-repeat-x"
             style={{
-              backgroundImage: `url(${tabletopAsset.url})`,
+              backgroundImage: `url(${tabletopUrl})`,
               backgroundPosition: "right bottom",
               backgroundSize: "auto 100%",
             }}
           />
           <HeroBooks />
-          <img src={alenaPhoto.url} alt="Алёна Кунилова" className="absolute inset-0 h-full w-full object-contain" fetchPriority="high" />
+          <img src={alenaPhotoUrl} alt="Алёна Кунилова" className="absolute inset-0 h-full w-full object-contain" fetchPriority="high" />
         </div>
       </section>
 
@@ -258,7 +258,7 @@ function Resume() {
               <div className="mb-3 text-sm font-medium uppercase tracking-wider text-muted-foreground">Сегодня</div>
               <p className="text-lg leading-relaxed text-foreground/85">В роли предпринимателя, CEO и бизнес-скаута с сентября 2026 года вместе с партнёрами развиваю собственный онлайн-проект <a href="https://ktotochno.ru/" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-foreground">Кто точно знает</a>, сервис доступа к живому опыту. Здесь можно выбрать практика, у которого есть нужный опыт и купить час его времени, чтобы поговорить.</p>
               <a href="https://ktotochno.ru/" target="_blank" rel="noreferrer" aria-label="Кто точно знает — сайт проекта" className="mt-5 inline-flex transition-opacity hover:opacity-80">
-                <img src={ktotochnoLogo.url} alt="Кто точно знает" className="h-9 w-auto md:h-10" loading="lazy" />
+                <img src={ktotochnoLogoUrl} alt="Кто точно знает" className="h-9 w-auto md:h-10" loading="lazy" />
               </a>
             </div>
           </div>
