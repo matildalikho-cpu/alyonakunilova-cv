@@ -191,7 +191,7 @@ function Resume() {
         </div>
       </header>
 
-      <section className="relative isolate overflow-hidden bg-background">
+      <section className="relative isolate overflow-hidden bg-hero">
         <div className="relative mx-auto max-w-6xl px-6 pt-8 pb-0 md:flex md:min-h-[480px] md:flex-col md:justify-center md:py-16">
         <div className="relative z-10 mb-6 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
           <span>CV</span>
